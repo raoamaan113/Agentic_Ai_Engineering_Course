@@ -1,4 +1,4 @@
-from Serivces.Classifier.classifier import (
+from Services.Classifier.classifier import (
     Classifier,
 )
 

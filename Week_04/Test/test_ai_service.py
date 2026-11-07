@@ -1,5 +1,4 @@
-from Serivces.Service.ai_service import AIService
-
+from Services.Service.ai_service import AIService
 
 class FakeClassifier:
 

@@ -3,13 +3,13 @@ from fastapi import (
     HTTPException,
 )
 
-from Serivces.Service.ai_service import (
+from Services.Service.ai_service import (
     AIService,
 )
-from Serivces.Classifier.rule_classifier import (
+
+from Services.Classifier.rule_classifier import (
     RuleClassifier,
 )
-
 
 router = APIRouter()
 

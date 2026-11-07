@@ -1,6 +1,6 @@
-from Serivces.Classifier.rule_classifier import RuleClassifier
-from Serivces.Classifier.keyword_classifier import KeywordClassifier
-
+#from Serivces.Classifier.rule_classifier import RuleClassifier
+from Services.Classifier.keyword_classifier import KeywordClassifier
+from Services.Classifier.rule_classifier import RuleClassifier
 
 # --- original 4 test cases ---
 
