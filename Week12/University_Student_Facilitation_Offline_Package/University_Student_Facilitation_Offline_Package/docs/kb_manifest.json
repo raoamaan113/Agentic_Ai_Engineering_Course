@@ -1,0 +1,35 @@
+{
+  "total_chunks": 23,
+  "documents": [
+    {
+      "document_id": "KB-01",
+      "title": "KB-01-registration",
+      "chunks": 4
+    },
+    {
+      "document_id": "KB-02",
+      "title": "KB-02-deficiency",
+      "chunks": 4
+    },
+    {
+      "document_id": "KB-03",
+      "title": "KB-03-repeat-withdrawal",
+      "chunks": 4
+    },
+    {
+      "document_id": "KB-04",
+      "title": "KB-04-transcript",
+      "chunks": 4
+    },
+    {
+      "document_id": "KB-05",
+      "title": "KB-05-electives",
+      "chunks": 3
+    },
+    {
+      "document_id": "KB-06",
+      "title": "KB-06-escalation",
+      "chunks": 4
+    }
+  ]
+}

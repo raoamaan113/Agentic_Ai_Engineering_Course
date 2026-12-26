@@ -1,0 +1,23 @@
+{
+  "CS301": {
+    "name": "Data Structures",
+    "available": true,
+    "prerequisites": [
+      "CS201"
+    ]
+  },
+  "CS401": {
+    "name": "Advanced Algorithms",
+    "available": true,
+    "prerequisites": [
+      "CS301"
+    ]
+  },
+  "CS402": {
+    "name": "Artificial Intelligence",
+    "available": false,
+    "prerequisites": [
+      "CS301"
+    ]
+  }
+}

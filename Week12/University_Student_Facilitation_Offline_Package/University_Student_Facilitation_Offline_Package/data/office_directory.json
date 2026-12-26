@@ -1,0 +1,30 @@
+{
+  "registration": {
+    "office": "Simulated Academic Facilitation Desk",
+    "next_step": "Prepare the course code and exact portal message; contact the academic facilitation desk in this simulated scenario."
+  },
+  "deficiency": {
+    "office": "Simulated Program Coordination Office",
+    "next_step": "Ask the program coordinator to verify the approved deficiency/prerequisite record."
+  },
+  "repeat_withdrawal": {
+    "office": "Simulated Academic Records Desk",
+    "next_step": "Request confirmation of the applicable rule and your academic record before submitting a request."
+  },
+  "transcript": {
+    "office": "Simulated Student Records Office",
+    "next_step": "Confirm the current form, fee (if any), and processing time with the student records office."
+  },
+  "elective": {
+    "office": "Simulated Program Coordination Office",
+    "next_step": "Confirm course offering, prerequisites and program approval before finalizing an elective."
+  },
+  "complaint": {
+    "office": "Simulated Student Facilitation Desk",
+    "next_step": "Prepare a concise issue summary without passwords or unnecessary personal information."
+  },
+  "general": {
+    "office": "Simulated Student Facilitation Desk",
+    "next_step": "Ask the student facilitation desk which office owns this query."
+  }
+}

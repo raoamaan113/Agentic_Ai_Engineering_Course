@@ -1,0 +1,7 @@
+{
+  "registration_rules": [
+    "All prerequisites must be passed.",
+    "Students with registration holds cannot register.",
+    "Courses must be available in the current semester."
+  ]
+}

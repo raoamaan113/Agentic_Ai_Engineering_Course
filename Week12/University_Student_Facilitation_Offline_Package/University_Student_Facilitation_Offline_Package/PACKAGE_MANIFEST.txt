@@ -1,0 +1,1 @@
+Offline baseline | Python 3.10+ | Standard library only | Synthetic data only | Entrypoint app/main.py\n

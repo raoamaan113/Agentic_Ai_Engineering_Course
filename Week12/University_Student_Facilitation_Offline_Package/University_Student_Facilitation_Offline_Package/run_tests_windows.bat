@@ -1,0 +1,1 @@
+@echo off\ncd /d "%~dp0"\npy -3 -m unittest discover -s tests -v\npause\n
